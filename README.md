@@ -1,0 +1,1 @@
+Portfolio.html is the official portfolio of NeOn Visuals. It showcases my work in video editing, graphic design and writing. Only the Portfolio.html file is meant for viewing. You can ignore the other files like logo.png or anything else in the folder.
